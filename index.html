@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Baltistan | Premium Travel Experience</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #0a3d62;
+      --secondary: #3c6382;
+      --accent: #e67e22;
+      --light: #f4f6f8;
+      --white: #ffffff;
+      --shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--light);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER & NAV */
+    header {
+      background: var(--primary);
+      color: var(--white);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      background: var(--secondary);
+      box-shadow: var(--shadow);
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: var(--primary);
+      color: var(--accent);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                  url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    /* CONTAINERS */
+    .container {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2::after {
+      content: '';
+      width: 50%;
+      height: 3px;
+      background: var(--accent);
+      position: absolute;
+      bottom: -10px;
+      left: 25%;
+    }
+
+    /* CARDS */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    /* BOOKING FORM */
+    .booking-wrapper {
+      background: var(--white);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: var(--secondary);
+      box-shadow: 0 0 5px rgba(60, 99, 130, 0.2);
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: var(--accent);
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      padding: 12px 30px;
+      text-decoration: none;
+      border-radius: 30px;
+      display: inline-block;
+      margin-top: 40px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 80px;
+    }
+
+    #msg {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #27ae60;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 2rem; }
+      nav a { padding: 10px 15px; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Explore Baltistan</h1>
+  <p>Your Gateway to the Roof of the World</p>
+</header>
+
+<nav>
+  <a href="#places">Destinations</a>
+  <a href="#hotel">Luxury Stay</a>
+  <a href="#booking">Book Trip</a>
+  <a href="#contact">Support</a>
+</nav>
+
+<div class="hero">
+  <h2>Experience Pure Nature</h2>
+  <p>Curated journeys through the heart of the Karakoram</p>
+</div>
+
+<section class="container" id="places">
+  <h2>Top Destinations</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581791534721-e599df4417f7" alt="Shigar">
+      <div class="card-content">
+        <h3>Shigar Valley</h3>
+        <p>A gateway to K2, home to the historic Shigar Fort and serene landscapes.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="./picture/WhatsApp Image 2026-04-12 at 7.47.04 PM.jpeg" alt="Ghanche">
+      <div class="card-content">
+        <h3>Ghanche District</h3>
+        <p>The "Sailing" of Baltistan, famous for its apricot orchards and Khaplu Palace.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1627894483216-2138af692e32" alt="Skardu">
+      <div class="card-content">
+        <h3>Skardu City</h3>
+        <p>The central hub featuring Shangrila Lake and the Cold Desert.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="hotel">
+  <h2>Premium Accommodation</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32" alt="Deluxe Room">
+      <div class="card-content">
+        <h3>Deluxe Mountain Suite</h3>
+        <p>Wake up to panoramic views of the peaks.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427" alt="Family Room">
+      <div class="card-content">
+        <h3>Executive Family Suite</h3>
+        <p>Spacious comfort for the whole family.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="booking">
+  <div class="booking-wrapper">
+    <h2>Online Reservation</h2>
+    <div class="form-group">
+      <input id="name" type="text" placeholder="Full Name">
+    </div>
+    <div class="form-group">
+      <input id="email" type="email" placeholder="Email Address">
+    </div>
+    <div class="form-group">
+      <input id="phone" type="text" placeholder="Phone Number">
+    </div>
+    <div class="form-group">
+      <input id="people" type="number" placeholder="Number of Guests">
+    </div>
+    <div class="form-group">
+      <input id="date" type="date">
+    </div>
+
+    <button onclick="bookNow()">Confirm Booking</button>
+    <p id="msg"></p>
+  </div>
+
+  <a class="btn-whatsapp" href="https://wa.me/923447500166">
+    💬 Chat with Travel Agent
+  </a>
+</section>
+
+<section class="container" id="contact">
+  <h2>Contact Information</h2>
+  <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+    <div>
+      <strong>📞 Phone</strong>
+      <p>+92 355 4432067</p>
+    </div>
+    <div>
+      <strong>✉️ Email</strong>
+      <p>msafwanali@gmail.com</p>
+    </div>
+    <div>
+      <strong>📍 Office</strong>
+      <p>Main Bazaar, Skardu, GB</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Explore Baltistan. All Rights Reserved.</p>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+<script>
+  // Replace with your actual credentials
+  const firebaseConfig = {
+  apiKey: "AIzaSyCnH66Ovf0Y3wjyW1ben1RUhKyFmi7ccx4",
+  authDomain: "safwan-travel.firebaseapp.com",
+  projectId: "safwan-travel",
+  storageBucket: "safwan-travel.firebasestorage.app",
+  messagingSenderId: "376593337467",
+  appId: "1:376593337467:web:dd43b2430fb116c675a6de",
+  measurementId: "G-NTS6M9FHHL"
+};
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+
+  function bookNow() {
+    const fields = ['name', 'email', 'phone', 'people', 'date'];
+    let data = {};
+    let isValid = true;
+
+    fields.forEach(field => {
+      const val = document.getElementById(field).value;
+      if(!val) isValid = false;
+      data[field] = val;
+    });
+
+    if(!isValid){
+      const msg = document.getElementById("msg");
+      msg.innerText = "⚠️ Please complete all fields.";
+      msg.style.color = "#e74c3c";
+      return;
+    }
+
+    db.collection("bookings").add({
+      ...data,
+      timestamp: new Date()
+    })
+    .then(() => {
+      const msg = document.getElementById("msg");
+      msg.innerText = "✅ Booking request sent! We will contact you soon.";
+      msg.style.color = "#27ae60";
+      // Clear form
+      fields.forEach(field => document.getElementById(field).value = "");
+    })
+    .catch((error) => {
+      console.error("Error: ", error);
+    });
+  }
+</script>
+
+</body>
+</html>
